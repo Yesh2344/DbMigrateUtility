@@ -34,6 +34,7 @@ class Config(BaseSettings):
 def get_config() -> Config:
     """Singleton accessor for Config."""
     return Config()
+# cleaner this way
 
 
 # Export a module‑level config instance for convenience
