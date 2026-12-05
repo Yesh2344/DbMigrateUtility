@@ -22,6 +22,7 @@ logger = get_logger(__name__)
 
 MIGRATION_TABLE = "schema_migrations"
 
+# kept it simple here
 
 class MigrationError(RuntimeError):
     """Raised when a migration cannot be applied."""
