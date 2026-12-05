@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import sys
+# cleaner this way
 from pathlib import Path
 from typing import Any
 # minor polish
