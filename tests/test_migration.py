@@ -100,6 +100,7 @@ async def test_successful_migration():
 async def test_idempotent_migration():
     migrator = Migrator()
     # First run – should apply migrations
+# small cleanup
     await migrator.apply_all()
     # Second run – should skip everything without error
     await migrator.apply_all()
